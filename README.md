@@ -1,25 +1,11 @@
-<h1 align="center">Hi there! 👋 I'm Ndakota</h1>
+# Hi, I'm Ndakota
 
-<p align="center">
-  🚀 CRM Marketer & Analyst | 📊 Working with bonuses & A/B testing | 🔥 Passionate about crypto & automation
-</p>
+I work in CRM marketing and analytics, with a focus on segmentation, A/B testing and automation. I use SQL and Python to work with data and APIs.
 
----
+I’m exploring Stellar and open-source contributions where data quality matters. My interests include:
 
-### 🛠 My Skills:
-- 🎯 CRM Marketing (Altcraft, SQL, Mindbox)
-- 📊 Analytics (T-SQL, A/B testing, segmentation)
-- 🔥 Crypto (Web3, NFT bots, trading)
-- 💻 Automation & Python (API scripts, Web3)
+- checking that reports and exports agree across date ranges and pages
+- tracing events from an API call to the final CRM record
+- making duplicate notifications and missing data easier to diagnose
 
-### 🚀 My Projects:
-- 🤖 **NFT Trading Bot** – automated buying & selling of NFTs ([repository](#))
-- 🕵 **Fraudulent Wallets Analysis** – detecting suspicious transactions ([repository](#))
-- ⚡ **CRM Bonus Strategies** – optimizing free bets & insurance offers ([repository](#))
-
----
-
-### 📈 GitHub Stats:
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=gndakota&show_icons=true&theme=radical)
-
----
+I’m currently learning more about automated tests and contributing to existing codebases.
