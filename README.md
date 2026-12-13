@@ -22,4 +22,14 @@ My read-only dashboard tracks payments for public Stellar accounts. It separates
 
 <br clear="right">
 
+### [Event Reliability Monitor](https://github.com/gndakota/event-reliability-monitor) &nbsp; [![Event Reliability Monitor CI](https://github.com/gndakota/event-reliability-monitor/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/gndakota/event-reliability-monitor/actions/workflows/ci.yml)
+
+<a href="https://github.com/gndakota/event-reliability-monitor/blob/main/docs/overview.png"><img align="right" width="27%" src="https://raw.githubusercontent.com/gndakota/event-reliability-monitor/v0.1.0/docs/overview.png" alt="Webhook delivery dashboard with latency, failures and retry history"></a>
+
+I built a FastAPI and React dashboard to trace webhook deliveries. The local demo uses synthetic events to show how duplicate deliveries, delays and retries affect the event log.
+
+[Dashboard preview](https://github.com/gndakota/event-reliability-monitor/blob/main/docs/overview.png) · [Run the demo](https://github.com/gndakota/event-reliability-monitor#run-the-demo) · [Release v0.1.0](https://github.com/gndakota/event-reliability-monitor/releases/tag/v0.1.0)
+
+<br clear="right">
+
 I’d like to help **Stellar** projects reproduce pagination bugs and test whether CSV and JSON exports match the payments returned by Horizon.
