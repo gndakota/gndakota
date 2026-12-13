@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="768" viewBox="0 0 1080 768" role="img" aria-labelledby="title description">
+  <title id="title">Payment reconciliation · Data Quality Toolkit v0.1.0</title>
+  <desc id="description">Summary of the synthetic demo files by payment ID. 001 matches. 002 changes from pending to paid. 003 is missing from the report. 004 appears twice in the report and never in the export.</desc>
+  <rect width="1080" height="768" rx="26" fill="#f5f7fb"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#14274a">
+    <g transform="translate(52 40)">
+      <rect width="50" height="50" rx="14" fill="#087c73"/>
+      <path d="M12 25l9 9 17-19" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="68" y="35" font-size="31" font-weight="700">Data Quality Toolkit</text>
+      <text x="976" y="34" text-anchor="end" font-size="25" fill="#465875">Synthetic demo &#183; v0.1.0</text>
+    </g>
+    <text x="52" y="168" font-size="54" font-weight="700" letter-spacing="-1.7">Payment reconciliation</text>
+    <text x="54" y="220" font-size="31" fill="#425575">Each file has 3 distinct IDs. Only 2 appear in both.</text>
+    <rect x="50" y="266" width="980" height="454" rx="22" fill="#fff" stroke="#d7dfee" stroke-width="2"/>
+    <g fill="#415372" font-size="29" font-weight="700" transform="translate(0 325)">
+      <text x="88">ID</text><text x="230">payments.csv</text><text x="481">report.csv</text><text x="731">Finding</text>
+    </g>
+    <g transform="translate(0 356)" font-size="32">
+      <path d="M52 0h976" stroke="#dfe5ef" stroke-width="2"/>
+      <text x="88" y="56" font-family="Consolas, monospace" font-weight="bold">001</text>
+      <text x="230" y="56">paid</text><text x="481" y="56">paid</text>
+      <rect x="716" y="18" width="182" height="55" rx="13" fill="#e2f6ef"/>
+      <text x="807" y="55" font-size="28" font-weight="700" text-anchor="middle" fill="#087052">Match</text>
+    </g>
+    <g transform="translate(0 446)" font-size="32">
+      <path d="M52 0h976" stroke="#dfe5ef" stroke-width="2"/>
+      <text x="88" y="56" font-family="Consolas, monospace" font-weight="bold">002</text>
+      <text x="230" y="56">pending</text><text x="481" y="56">paid</text>
+      <rect x="716" y="18" width="267" height="55" rx="13" fill="#e8e7ff"/>
+      <text x="849.5" y="55" font-size="28" font-weight="700" text-anchor="middle" fill="#4538b4">Status changed</text>
+    </g>
+    <g transform="translate(0 536)" font-size="32">
+      <path d="M52 0h976" stroke="#dfe5ef" stroke-width="2"/>
+      <text x="88" y="56" font-family="Consolas, monospace" font-weight="bold">003</text>
+      <text x="230" y="56">paid</text><text x="481" y="56">—</text>
+      <rect x="716" y="18" width="184" height="55" rx="13" fill="#ffebe5"/>
+      <text x="808" y="55" font-size="28" font-weight="700" text-anchor="middle" fill="#a13b15">Missing</text>
+    </g>
+    <g transform="translate(0 626)" font-size="32">
+      <path d="M52 0h976" stroke="#dfe5ef" stroke-width="2"/>
+      <text x="88" y="56" font-family="Consolas, monospace" font-weight="bold">004</text>
+      <text x="230" y="56">—</text><text x="481" y="56">paid × 2</text>
+      <rect x="716" y="18" width="266" height="55" rx="13" fill="#fff1d3"/>
+      <text x="849" y="55" font-size="28" font-weight="700" text-anchor="middle" fill="#895102">Extra, repeated</text>
+    </g>
+  </g>
+</svg>
